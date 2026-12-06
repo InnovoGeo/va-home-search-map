@@ -163518,7 +163518,8 @@
           "Record bedroom (6) and bath (6 full/2 half) totals may include the two garage apartments and the pool-house bath; main-house-only counts are not broken out. Crawl-space foundation (no basement).",
           "Garage apartments appear to be in the attached 4-car garage; not counted as a detached ADU.",
           "Models $903,000 to $1,128,109 (best $1,106,600).",
-          "The page also shows a later list date (2024-10-29, $1,095,000) after the last sale; outcome not labeled."
+          "The page also shows a later list date (2024-10-29, $1,095,000) after the last sale; outcome not labeled.",
+          "QA 2026-12-06: bedroom count corroborated - Tazewell County assessment record shows 6 bedrooms (one dwelling record with 1 extra kitchen), matching the MLS 6; whether the two garage-apartment bedrooms are among the 6 is not stated, but they are on the same property and no source gives a different count. House parcel 9.10 ac alone."
         ],
         "checked_on": "2026-12-06",
         "city": "Richlands",
@@ -163527,7 +163528,9 @@
         "detached_adu": 0,
         "detached_garage": 0,
         "discrepancies": [
-          "Movoto sold record writes the address as \"168 Sandy Lane Richlands Va 24641\"; Realtor.com address suggest/Homefinder use \"168 Sandy Ln\". Same house number and ZIP; Movoto coordinates within ~200 m of the page coordinates; treated as the same property."
+          "Movoto sold record writes the address as \"168 Sandy Lane Richlands Va 24641\"; Realtor.com address suggest/Homefinder use \"168 Sandy Ln\". Same house number and ZIP; Movoto coordinates within ~200 m of the page coordinates; treated as the same property.",
+          "Baths: MLS 6 full + 2 half vs Tazewell assessor 5 full + 3 half (8 total either way; both meet 4+ full). Bedrooms agree: 6 in MLS record, MLS narrative, Movoto and the county assessor.",
+          "Acreage: MLS 27.53 ac is the house parcel 104 A 0057 (9.10 ac) plus the adjoining same-owner parcel 104 A 0056 (18.12 ac); the house parcel alone is 2+ ac."
         ],
         "eligibility_status": "confirmed_physical_match",
         "eligible_for_map": true,
@@ -163568,6 +163571,15 @@
         ],
         "property_type": "Off-market pilot",
         "publish_on_map": true,
+        "qa_history": [
+          {
+            "action": "kept_published",
+            "at": "2026-12-06T05:23:26-05:00",
+            "date": "2026-12-06",
+            "evidence_directory": "/workspace/offmarket-qa-20261206",
+            "reason": "Bedroom count 6 consistent across MLS record, narrative, Movoto and county assessor; house parcel 9.10 ac."
+          }
+        ],
         "sources": [
           {
             "checked_on": "2026-12-06",
@@ -163580,6 +163592,12 @@
             "notes": "Discovery and sale-history cross-check only; physical facts taken from the exact Homefinder page.",
             "purpose": "Discovery (Movoto Virginia sold archive, 5+bd/4+ba/2+ac filter; Movoto sold record close 2024-05-08 $1,070,000)",
             "url": "https://www.movoto.com/richlands-va/168-sandy-ln-richlands-va-24641/pid_5s56lj03oh/"
+          },
+          {
+            "checked_on": "2026-12-06",
+            "notes": "Saved /workspace/offmarket-qa-20261206/vgsi_13912.txt. Bedroom(s) 6, Full Bath(s) 5, Half Bath(s) 3, Total Rooms 15, Extra Kitchen(s) 1, living area 6,920 sf, built 1978, one building record; house parcel 9.10 ac; sale 2024-05-08 $1,070,000 (Huang/Schwartz). Adjoining parcel 104 A 0056 (acct 13822, 18.12 ac, same owners) per Tazewell GIS (/workspace/offmarket-qa-20261206/taz_wfs.json).",
+            "purpose": "County assessment record (Tazewell County, Vision/VGSI, acct 13912, Mblu 104/A/0057): bedrooms, baths, kitchens, acreage, sale",
+            "url": "https://gis.vgsi.com/tazewellcountyva/Parcel.aspx?pid=13912"
           }
         ],
         "sqft": 6810,
@@ -163602,116 +163620,6 @@
         "waterfront": 0,
         "year_built": 1978,
         "zip": "24641"
-      },
-      "type": "Feature"
-    },
-    {
-      "geometry": {
-        "coordinates": [
-          -83.040366,
-          36.757892
-        ],
-        "type": "Point"
-      },
-      "properties": {
-        "acres": 5.2,
-        "added_to_pilot_on": "2026-12-06",
-        "address": "271 Burgan Rd",
-        "basement": 1,
-        "baths": 4.0,
-        "baths_full": 4,
-        "baths_half": 0,
-        "beds": 6,
-        "caveats": [
-          "Reference estimate observed December 6, 2026; model valuation date and provider names are not displayed. Not an appraisal, current asking price, or evidence of willingness to sell.",
-          "Physical facts come from the archived MLS record syndicated on the exact property page; not independently corroborated by county assessor, inspection, survey or septic permit. No owner has been contacted.",
-          "Historical sale 2025-07-02 for $460,000 is shown separately and is not a current value.",
-          "Narrative says additional parcels convey (23E-(59)-12A, 13A, 14A); the 5.2-acre record lot may include them.",
-          "Basement bedroom described as suitable for guests or an in-law suite, but no second kitchen/separate living area documented; not flagged multigenerational.",
-          "Models $374,307 to $457,500 (best $400,000)."
-        ],
-        "checked_on": "2026-12-06",
-        "city": "Pennington Gap",
-        "coordinate_source": "https://homefinder.com/realestateandhomes-detail/271-Burgan-Rd_Pennington-Gap_VA_24277_M93003-45940",
-        "county": "Lee",
-        "detached_adu": 0,
-        "detached_garage": 1,
-        "discrepancies": [
-          "Movoto sold record writes the address as \"271 Burgan Road Pennington Gap Va 24277\"; Realtor.com address suggest/Homefinder use \"271 Burgan Rd\". Same house number and ZIP; Movoto coordinates within ~200 m of the page coordinates; treated as the same property."
-        ],
-        "eligibility_status": "confirmed_physical_match",
-        "eligible_for_map": true,
-        "features": [
-          "Updated home (1990) on 5.2 acres (Pennington Gap 24277, Lee County), about 4,835 sf",
-          "6 bd / 4 full (narrative: \"6 spacious bedrooms and 4 full bathrooms\"); fully refinished basement with an additional bedroom",
-          "2-car attached garage plus 2-car detached garage/workshop, RV hookup, hot tub, above-ground pool",
-          "6 bd / 4 full, about 4,835 sf; built 1990; 5.2 acres per record"
-        ],
-        "fenced": 0,
-        "first_seen_at": null,
-        "historical_sale_amount": 460000,
-        "historical_sale_date": "2025-07-02",
-        "id": "offmarket-271-burgan-24277",
-        "in_default": 0,
-        "latitude": 36.757892,
-        "longitude": -83.040366,
-        "map_url": null,
-        "meets_must_haves": 1,
-        "multigenerational": 0,
-        "owner_interest": "Unknown; no outreach",
-        "photo_url": null,
-        "pier_or_dock": 0,
-        "price": null,
-        "property_page_site": "realtor",
-        "property_page_url": "https://www.realtor.com/realestateandhomes-detail/271-Burgan-Rd_Pennington-Gap_VA_24277_M93003-45940",
-        "property_pages": [
-          {
-            "label": "Realtor.com",
-            "site": "realtor",
-            "url": "https://www.realtor.com/realestateandhomes-detail/271-Burgan-Rd_Pennington-Gap_VA_24277_M93003-45940"
-          },
-          {
-            "label": "Homefinder",
-            "site": "homefinder",
-            "url": "https://homefinder.com/realestateandhomes-detail/271-Burgan-Rd_Pennington-Gap_VA_24277_M93003-45940"
-          }
-        ],
-        "property_type": "Off-market pilot",
-        "publish_on_map": true,
-        "sources": [
-          {
-            "checked_on": "2026-12-06",
-            "notes": "Saved __NEXT_DATA__ as /workspace/offmarket-daily-20261206/hf_next/9300345940.json. beds=6;full=4;half=None;lot_sqft=226512;best estimate=400000;models=[400000, 457500, 374307];coords=(36.757892,-83.040366);last sale 2025-07-02 $460000",
-            "purpose": "PRIMARY exact property: current status, beds, full/half baths, lot, past MLS narrative/details, automated estimates, source coordinates",
-            "url": "https://homefinder.com/realestateandhomes-detail/271-Burgan-Rd_Pennington-Gap_VA_24277_M93003-45940"
-          },
-          {
-            "checked_on": "2026-12-06",
-            "notes": "Discovery and sale-history cross-check only; physical facts taken from the exact Homefinder page.",
-            "purpose": "Discovery (Movoto Virginia sold archive, 5+bd/4+ba/2+ac filter; Movoto sold record close 2025-07-14 $460,000)",
-            "url": "https://www.movoto.com/pennington-gap-va/271-burgan-rd-pennington-gap-va-24277-572_1172933/"
-          }
-        ],
-        "sqft": 4835,
-        "state": "VA",
-        "status": "offmarket_pilot",
-        "status_evidence": "Exact Homefinder (Realtor.com-powered) property page fetched 2026-12-06 shows status 'sold' with no active offering; Realtor.com address suggest returns ['recently_sold', 'off_market'] (no for_sale/pending/coming_soon). Movoto sold archive lists it as Closed. Not present in the 2026-12-06 Redfin/Zillow/Movoto listed scans (Realtor.com 429 today) or listings DB (normalized address+ZIP). Owner interest unknown.",
-        "status_label": "Off-market pilot—not listed / owner interest unknown",
-        "url": "https://www.realtor.com/realestateandhomes-detail/271-Burgan-Rd_Pennington-Gap_VA_24277_M93003-45940",
-        "value_amount": 400000,
-        "value_effective_date": null,
-        "value_kind": "Automated Real Estimate reference—not an asking price",
-        "value_models_observed": [
-          400000,
-          457500,
-          374307
-        ],
-        "value_observed_on": "2026-12-06",
-        "walkout_basement": 0,
-        "water_access_type": "None documented",
-        "waterfront": 0,
-        "year_built": 1990,
-        "zip": "24277"
       },
       "type": "Feature"
     },
@@ -163822,116 +163730,6 @@
         "waterfront": 0,
         "year_built": 2003,
         "zip": "24503"
-      },
-      "type": "Feature"
-    },
-    {
-      "geometry": {
-        "coordinates": [
-          -78.794524,
-          37.252182
-        ],
-        "type": "Point"
-      },
-      "properties": {
-        "acres": 4.0,
-        "added_to_pilot_on": "2026-12-06",
-        "address": "1505 Chestnut Grove Rd",
-        "basement": 1,
-        "baths": 5.5,
-        "baths_full": 5,
-        "baths_half": 1,
-        "beds": 5,
-        "caveats": [
-          "Reference estimate observed December 6, 2026; model valuation date and provider names are not displayed. Not an appraisal, current asking price, or evidence of willingness to sell.",
-          "Physical facts come from the archived MLS record syndicated on the exact property page; not independently corroborated by county assessor, inspection, survey or septic permit. No owner has been contacted.",
-          "Historical sale 2026-02-27 for $550,000 is shown separately and is not a current value.",
-          "Narrative explicitly describes the primary plus three en-suite bedrooms; the fifth bedroom is evidenced by the record room list (Bedroom 5, 14x11, level 2) rather than the narrative.",
-          "Sold 2026-02-27 (recent sale); Movoto shows a close date of 2026-01-18 for the same $550,000 sale. Narrative mentions a $600,000 appraisal (seller-reported, not verified).",
-          "Models $548,300 to $598,262 (best $556,000)."
-        ],
-        "checked_on": "2026-12-06",
-        "city": "Appomattox",
-        "coordinate_source": "https://homefinder.com/realestateandhomes-detail/1505-Chestnut-Grove-Rd_Appomattox_VA_24522_M50404-28385",
-        "county": "Appomattox",
-        "detached_adu": 0,
-        "detached_garage": 0,
-        "discrepancies": [
-          "Movoto sold record writes the address as \"1505 Chestnut Grv\"; Realtor.com address suggest/Homefinder use \"1505 Chestnut Grove Rd\". Same house number and ZIP; Movoto coordinates within ~200 m of the page coordinates; treated as the same property."
-        ],
-        "eligibility_status": "confirmed_physical_match",
-        "eligible_for_map": true,
-        "features": [
-          "Two-story home (2003) on 4 acres (rural Appomattox 24522), about 4,283 sf; renovated kitchen; new HVAC, roof and flooring per narrative",
-          "5 bd / 5 full + 1 half: record lists primary plus bedrooms 2-5 (all level 2) with dimensions; narrative: three additional bedrooms each with en-suite bath",
-          "Finished terrace level with 3 bonus rooms, oversized bath and den; 3-car attached garage",
-          "5 bd / 5 full + 1 half, about 4,283 sf; built 2003; 4.0 acres per record"
-        ],
-        "fenced": 0,
-        "first_seen_at": null,
-        "historical_sale_amount": 550000,
-        "historical_sale_date": "2026-02-27",
-        "id": "offmarket-1505-chestnut-24522",
-        "in_default": 0,
-        "latitude": 37.252182,
-        "longitude": -78.794524,
-        "map_url": null,
-        "meets_must_haves": 1,
-        "multigenerational": 0,
-        "owner_interest": "Unknown; no outreach",
-        "photo_url": null,
-        "pier_or_dock": 0,
-        "price": null,
-        "property_page_site": "realtor",
-        "property_page_url": "https://www.realtor.com/realestateandhomes-detail/1505-Chestnut-Grove-Rd_Appomattox_VA_24522_M50404-28385",
-        "property_pages": [
-          {
-            "label": "Realtor.com",
-            "site": "realtor",
-            "url": "https://www.realtor.com/realestateandhomes-detail/1505-Chestnut-Grove-Rd_Appomattox_VA_24522_M50404-28385"
-          },
-          {
-            "label": "Homefinder",
-            "site": "homefinder",
-            "url": "https://homefinder.com/realestateandhomes-detail/1505-Chestnut-Grove-Rd_Appomattox_VA_24522_M50404-28385"
-          }
-        ],
-        "property_type": "Off-market pilot",
-        "publish_on_map": true,
-        "sources": [
-          {
-            "checked_on": "2026-12-06",
-            "notes": "Saved __NEXT_DATA__ as /workspace/offmarket-daily-20261206/hf_next/5040428385.json. beds=5;full=5;half=1;lot_sqft=174240;best estimate=556000;models=[556000, 548300, 598262];coords=(37.252182,-78.794524);last sale 2026-02-27 $550000",
-            "purpose": "PRIMARY exact property: current status, beds, full/half baths, lot, past MLS narrative/details, automated estimates, source coordinates",
-            "url": "https://homefinder.com/realestateandhomes-detail/1505-Chestnut-Grove-Rd_Appomattox_VA_24522_M50404-28385"
-          },
-          {
-            "checked_on": "2026-12-06",
-            "notes": "Discovery and sale-history cross-check only; physical facts taken from the exact Homefinder page.",
-            "purpose": "Discovery (Movoto Virginia sold archive, 5+bd/4+ba/2+ac filter; Movoto sold record close 2026-01-18 $550,000)",
-            "url": "https://www.movoto.com/appomattox-va/1505-chestnut-grove-rd-appomattox-va-24522/pid_1y32yls1oh/"
-          }
-        ],
-        "sqft": 4283,
-        "state": "VA",
-        "status": "offmarket_pilot",
-        "status_evidence": "Exact Homefinder (Realtor.com-powered) property page fetched 2026-12-06 shows status 'sold' with no active offering; Realtor.com address suggest returns ['recently_sold', 'off_market'] (no for_sale/pending/coming_soon). Movoto sold archive lists it as Closed. Not present in the 2026-12-06 Redfin/Zillow/Movoto listed scans (Realtor.com 429 today) or listings DB (normalized address+ZIP). Owner interest unknown.",
-        "status_label": "Off-market pilot—not listed / owner interest unknown",
-        "url": "https://www.realtor.com/realestateandhomes-detail/1505-Chestnut-Grove-Rd_Appomattox_VA_24522_M50404-28385",
-        "value_amount": 556000,
-        "value_effective_date": null,
-        "value_kind": "Automated Real Estimate reference—not an asking price",
-        "value_models_observed": [
-          556000,
-          548300,
-          598262
-        ],
-        "value_observed_on": "2026-12-06",
-        "walkout_basement": 0,
-        "water_access_type": "None documented",
-        "waterfront": 0,
-        "year_built": 2003,
-        "zip": "24522"
       },
       "type": "Feature"
     },
@@ -164154,8 +163952,8 @@
       "type": "Feature"
     }
   ],
-  "generated_at": "2026-12-06T05:15:46-05:00",
-  "generated_label": "Dec 6, 2026, 5:15 AM ET",
+  "generated_at": "2026-12-06T05:23:33-05:00",
+  "generated_label": "Dec 6, 2026, 5:23 AM ET",
   "name": "InnovoGeo home search — VA",
   "type": "FeatureCollection"
 }
