@@ -549,18 +549,18 @@
     {
       "geometry": {
         "coordinates": [
-          -77.74650427450567,
-          37.331575183525345
+          -77.922434,
+          37.817082
         ],
         "type": "Point"
       },
       "properties": {
         "acres": null,
-        "address": "12420 Coalboro Road",
+        "address": "4171 New Line Rd",
         "basement": 0,
         "baths": 4.5,
         "beds": 5,
-        "city": "Chesterfield",
+        "city": "Gum Spring",
         "county": null,
         "detached_adu": 0,
         "detached_garage": 0,
@@ -571,17 +571,17 @@
         "in_default": 0,
         "meets_must_haves": 0,
         "multigenerational": 0,
-        "photo_url": "https://nh.rdcpix.com/48eb7c083ba496cf9b9a053e679e43bbe-f1295897910s.jpg",
+        "photo_url": "https://nh.rdcpix.com/84ef53ace3127ee78a218ea8a9ae07e4e-f1295897910s.jpg",
         "pier_or_dock": 0,
-        "price": 799990,
+        "price": 729990,
         "property_type": "single_family",
         "sqft": 3738,
         "state": "VA",
         "status": "active",
-        "url": "https://www.realtor.com/realestateandhomes-detail/Waverly_Coalboro-Estates_12420-Coalboro-Road_Chesterfield_VA_23838_P417001029361",
+        "url": "https://www.realtor.com/realestateandhomes-detail/Waverly_Olivers-Trail_4171-New-Line-Rd_Gum-Spring_VA_23065_P417001029533",
         "walkout_basement": 0,
         "waterfront": 0,
-        "zip": "23838"
+        "zip": "23065"
       },
       "type": "Feature"
     },
@@ -1212,39 +1212,39 @@
     {
       "geometry": {
         "coordinates": [
-          -77.8944,
-          37.7698
+          -77.11692341037353,
+          37.54167399634899
         ],
         "type": "Point"
       },
       "properties": {
         "acres": null,
-        "address": "3170 Three Chopt Rd.",
+        "address": "5774 Stingray Point Boulevard",
         "basement": 0,
         "baths": 4.5,
         "beds": 5,
-        "city": "Gum Spring",
+        "city": "New Kent",
         "county": null,
         "detached_adu": 0,
         "detached_garage": 0,
-        "east_of_i95": 0,
+        "east_of_i95": 1,
         "fenced": 0,
         "first_seen_at": "2026-10-04T18:22:14-04:00",
         "id": 35,
         "in_default": 0,
         "meets_must_haves": 0,
         "multigenerational": 0,
-        "photo_url": "https://nh.rdcpix.com/36b65c0b98269c71c25427a42480b0f9e-f4286637536s.jpg",
+        "photo_url": "https://nh.rdcpix.com/f92e1348ddb4cdd5534e2111232a3f89e-f4286637536s.jpg",
         "pier_or_dock": 0,
-        "price": 719990,
+        "price": 679990,
         "property_type": "single_family",
         "sqft": 3738,
         "state": "VA",
         "status": "active",
-        "url": "https://www.realtor.com/realestateandhomes-detail/Waverly_Shepherds-Trail_3170-Three-Chopt-Rd_Gum-Spring_VA_23065_P417001029613",
+        "url": "https://www.realtor.com/realestateandhomes-detail/Waverly_Greenwood-Estates_5774-Stingray-Point-Boulevard_New-Kent_VA_23124_P417001051246",
         "walkout_basement": 0,
         "waterfront": 0,
-        "zip": "23065"
+        "zip": "23124"
       },
       "type": "Feature"
     },
@@ -2142,6 +2142,45 @@
         "walkout_basement": 0,
         "waterfront": 0,
         "zip": "23430"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -76.093292,
+          36.628101
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "acres": null,
+        "address": "Lot 8 New Bridge Road",
+        "basement": 0,
+        "baths": 5.5,
+        "beds": 6,
+        "city": "Virginia Beach",
+        "county": null,
+        "detached_adu": 0,
+        "detached_garage": 0,
+        "east_of_i95": 1,
+        "fenced": 0,
+        "first_seen_at": "2026-10-04T18:22:14-04:00",
+        "id": 64,
+        "in_default": 0,
+        "meets_must_haves": 0,
+        "multigenerational": 0,
+        "photo_url": "https://nh.rdcpix.com/b234666ac82596d4507d7c488a23f598e-f126489622s.jpg",
+        "pier_or_dock": 0,
+        "price": 837094,
+        "property_type": "single_family",
+        "sqft": 4350,
+        "state": "VA",
+        "status": "active",
+        "url": "https://www.realtor.com/realestateandhomes-detail/Ava-2-Story_Build-on-Your-Lot-Pungo_Lot-8-New-Bridge-Road_Virginia-Beach_VA_23457_P417000979335",
+        "walkout_basement": 0,
+        "waterfront": 0,
+        "zip": "23457"
       },
       "type": "Feature"
     },
@@ -13909,7 +13948,7 @@
         "in_default": 1,
         "meets_must_haves": 1,
         "multigenerational": 0,
-        "photo_url": "https://ap.rdcpix.com/79494dca37629344085b382de8266656l-m1015315561s.jpg",
+        "photo_url": "https://ap.rdcpix.com/79494dca37629344085b382de8266656l-m3563794106s.jpg",
         "pier_or_dock": 0,
         "price": 799900,
         "property_type": "single_family",
@@ -20814,7 +20853,7 @@
         "multigenerational": 0,
         "photo_url": "https://ap.rdcpix.com/afc7fbe08d514073de5a446628eacb5dl-m2189717551s.jpg",
         "pier_or_dock": 0,
-        "price": 699000,
+        "price": 679000,
         "property_type": "single_family",
         "sqft": 4539,
         "state": "VA",
@@ -32256,6 +32295,45 @@
     {
       "geometry": {
         "coordinates": [
+          -76.093292,
+          36.628101
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "acres": null,
+        "address": "Lot 8 New Bridge Road",
+        "basement": 0,
+        "baths": 4.5,
+        "beds": 6,
+        "city": "Virginia Beach",
+        "county": null,
+        "detached_adu": 0,
+        "detached_garage": 0,
+        "east_of_i95": 1,
+        "fenced": 0,
+        "first_seen_at": "2026-10-06T06:15:31-04:00",
+        "id": 854,
+        "in_default": 0,
+        "meets_must_haves": 0,
+        "multigenerational": 0,
+        "photo_url": "https://nh.rdcpix.com/00ec66595fc206a82de8b4e49be39a26e-f222737366s.jpg",
+        "pier_or_dock": 0,
+        "price": 986391,
+        "property_type": "single_family",
+        "sqft": 4430,
+        "state": "VA",
+        "status": "active",
+        "url": "https://www.realtor.com/realestateandhomes-detail/Bellview_Build-on-Your-Lot-Pungo_Lot-8-New-Bridge-Road_Virginia-Beach_VA_23457_P417000978466",
+        "walkout_basement": 0,
+        "waterfront": 0,
+        "zip": "23457"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
           -79.945821,
           37.241052
         ],
@@ -34239,6 +34317,45 @@
         "walkout_basement": 0,
         "waterfront": 0,
         "zip": "23452"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -76.093292,
+          36.628101
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "acres": null,
+        "address": "Lot 8 New Bridge Road",
+        "basement": 0,
+        "baths": 4.5,
+        "beds": 5,
+        "city": "Virginia Beach",
+        "county": null,
+        "detached_adu": 0,
+        "detached_garage": 0,
+        "east_of_i95": 1,
+        "fenced": 0,
+        "first_seen_at": "2026-10-06T06:15:31-04:00",
+        "id": 907,
+        "in_default": 0,
+        "meets_must_haves": 0,
+        "multigenerational": 0,
+        "photo_url": "https://nh.rdcpix.com/b4a2881342ddc74cf92d03ecd16d19cbe-f3603264937s.jpg",
+        "pier_or_dock": 0,
+        "price": 796935,
+        "property_type": "single_family",
+        "sqft": 3870,
+        "state": "VA",
+        "status": "active",
+        "url": "https://www.realtor.com/realestateandhomes-detail/Laura_Build-on-Your-Lot-Pungo_Lot-8-New-Bridge-Road_Virginia-Beach_VA_23457_P417000978473",
+        "walkout_basement": 0,
+        "waterfront": 0,
+        "zip": "23457"
       },
       "type": "Feature"
     },
@@ -38691,39 +38808,39 @@
     {
       "geometry": {
         "coordinates": [
-          -77.71997,
-          37.37526
+          -77.5094,
+          37.6849
         ],
         "type": "Point"
       },
       "properties": {
         "acres": null,
-        "address": "16800 Copperland Ct.",
+        "address": "3908 Lyons Mill Lane",
         "basement": 0,
-        "baths": 4,
+        "baths": 5,
         "beds": 5,
-        "city": "Chesterfield",
+        "city": "GLEN ALLEN",
         "county": null,
         "detached_adu": 0,
         "detached_garage": 0,
-        "east_of_i95": 0,
+        "east_of_i95": 1,
         "fenced": 0,
         "first_seen_at": "2026-10-06T06:15:31-04:00",
         "id": 1024,
         "in_default": 0,
         "meets_must_haves": 0,
         "multigenerational": 0,
-        "photo_url": "https://nh.rdcpix.com/10480614e76cfe58b74dfa476e9043f5e-f138310931s.jpg",
+        "photo_url": "https://nh.rdcpix.com/545d9ce883f4a7b583fe0068696eadc1e-f460374279s.jpg",
         "pier_or_dock": 0,
-        "price": 711990,
+        "price": 1079990,
         "property_type": "single_family",
-        "sqft": 3138,
+        "sqft": 4261,
         "state": "VA",
         "status": "active",
-        "url": "https://www.realtor.com/realestateandhomes-detail/Jamestown_Copper-Grove_16800-Copperland-Ct_Chesterfield_VA_23838_P417000931235",
+        "url": "https://www.realtor.com/realestateandhomes-detail/JAMESTOWN_Sheppard-Mill_3908-Lyons-Mill-Lane_GLEN-ALLEN_VA_23059_P417000936411",
         "walkout_basement": 0,
         "waterfront": 0,
-        "zip": "23838"
+        "zip": "23059"
       },
       "type": "Feature"
     },
@@ -42825,39 +42942,39 @@
     {
       "geometry": {
         "coordinates": [
-          -77.71997,
-          37.37526
+          -77.5094,
+          37.6849
         ],
         "type": "Point"
       },
       "properties": {
         "acres": null,
-        "address": "16800 Copperland Ct.",
+        "address": "3908 Lyons Mill Lane",
         "basement": 0,
-        "baths": 4,
-        "beds": 5,
-        "city": "Chesterfield",
+        "baths": 5,
+        "beds": 6,
+        "city": "GLEN ALLEN",
         "county": null,
         "detached_adu": 0,
         "detached_garage": 0,
-        "east_of_i95": 0,
+        "east_of_i95": 1,
         "fenced": 0,
         "first_seen_at": "2026-10-06T06:15:32-04:00",
         "id": 1141,
         "in_default": 0,
         "meets_must_haves": 0,
         "multigenerational": 0,
-        "photo_url": "https://nh.rdcpix.com/fdde02fb6f39578c060b00d3a4d9316ce-f1310423816s.jpg",
+        "photo_url": "https://nh.rdcpix.com/2713bcdb593a1429d543944a5d2d4baae-f2221221440s.jpg",
         "pier_or_dock": 0,
-        "price": 657990,
+        "price": 999990,
         "property_type": "single_family",
-        "sqft": 3150,
+        "sqft": 4241,
         "state": "VA",
         "status": "active",
-        "url": "https://www.realtor.com/realestateandhomes-detail/Summit_Copper-Grove_16800-Copperland-Ct_Chesterfield_VA_23838_P417000931238",
+        "url": "https://www.realtor.com/realestateandhomes-detail/SUMMIT_Sheppard-Mill_3908-Lyons-Mill-Lane_GLEN-ALLEN_VA_23059_P417000936412",
         "walkout_basement": 0,
         "waterfront": 0,
-        "zip": "23838"
+        "zip": "23059"
       },
       "type": "Feature"
     },
@@ -47605,7 +47722,7 @@
         "in_default": 1,
         "meets_must_haves": 1,
         "multigenerational": 0,
-        "photo_url": "https://photos.zillowstatic.com/fp/1129988febdf19b2ab8d0f2b97e79526-p_e.jpg",
+        "photo_url": "https://photos.zillowstatic.com/fp/c48b4e4be42a096ccf8afea2d7ce7b9c-p_e.jpg",
         "pier_or_dock": 0,
         "price": 1150000,
         "property_type": "SINGLE_FAMILY",
@@ -59656,7 +59773,7 @@
         "in_default": 1,
         "meets_must_haves": 1,
         "multigenerational": 0,
-        "photo_url": "https://ap.rdcpix.com/5f1b18c9faba82b1e569a90576fe837dl-m3760635904s.jpg",
+        "photo_url": "https://ap.rdcpix.com/5f1b18c9faba82b1e569a90576fe837dl-m1038156135s.jpg",
         "pier_or_dock": 0,
         "price": 1150000,
         "property_type": "single_family",
@@ -71746,7 +71863,7 @@
         "in_default": 0,
         "meets_must_haves": 0,
         "multigenerational": 0,
-        "photo_url": "https://photos.zillowstatic.com/fp/e992fb15b5c05c0547488d78040e0dcf-p_e.jpg",
+        "photo_url": "https://photos.zillowstatic.com/fp/e9965a6028247c47101b1e19c2bf6987-p_e.jpg",
         "pier_or_dock": 0,
         "price": 799900,
         "property_type": "SINGLE_FAMILY",
@@ -76170,6 +76287,45 @@
     {
       "geometry": {
         "coordinates": [
+          -76.093292,
+          36.628101
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "acres": null,
+        "address": "Lot 8 New Bridge Road",
+        "basement": 0,
+        "baths": 4,
+        "beds": 6,
+        "city": "Virginia Beach",
+        "county": null,
+        "detached_adu": 0,
+        "detached_garage": 0,
+        "east_of_i95": 1,
+        "fenced": 0,
+        "first_seen_at": "2026-11-17T06:18:32-05:00",
+        "id": 2020,
+        "in_default": 0,
+        "meets_must_haves": 0,
+        "multigenerational": 0,
+        "photo_url": "https://nh.rdcpix.com/85f160e9f32e5e708f99bfa4596eac1be-f4204059469s.jpg",
+        "pier_or_dock": 0,
+        "price": 748758,
+        "property_type": "single_family",
+        "sqft": 3710,
+        "state": "VA",
+        "status": "active",
+        "url": "https://www.realtor.com/realestateandhomes-detail/Marie_Build-on-Your-Lot-Pungo_Lot-8-New-Bridge-Road_Virginia-Beach_VA_23457_P417000978471",
+        "walkout_basement": 0,
+        "waterfront": 0,
+        "zip": "23457"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
           -78.058265,
           36.544348
         ],
@@ -79000,7 +79156,7 @@
         "in_default": 0,
         "meets_must_haves": 0,
         "multigenerational": 0,
-        "photo_url": "https://ap.rdcpix.com/3135abc14be97d36ed9be1e7ae508217l-m3905323938s.jpg",
+        "photo_url": "https://ap.rdcpix.com/3135abc14be97d36ed9be1e7ae508217l-m3187315223s.jpg",
         "pier_or_dock": 0,
         "price": 1095000,
         "property_type": "single_family",
@@ -79977,7 +80133,7 @@
         "multigenerational": 0,
         "photo_url": "https://photos.zillowstatic.com/fp/b73b929f994eaeaa0b05f221a6e54131-p_e.jpg",
         "pier_or_dock": 0,
-        "price": 625000,
+        "price": 599900,
         "property_type": "SINGLE_FAMILY",
         "sqft": 2890,
         "state": "VA",
@@ -88167,7 +88323,7 @@
         "multigenerational": 0,
         "photo_url": "https://ap.rdcpix.com/6e51e6d4a5df16c73be7caa46cf7bac9l-m4282648264s.jpg",
         "pier_or_dock": 0,
-        "price": 1150000,
+        "price": 1100000,
         "property_type": "single_family",
         "sqft": 5150,
         "state": "VA",
@@ -88192,7 +88348,7 @@
         "address": "307 Smithfield Blvd",
         "basement": 0,
         "baths": 4.5,
-        "beds": 6,
+        "beds": 5,
         "city": "Smithfield",
         "county": null,
         "detached_adu": 0,
@@ -90600,6 +90756,357 @@
     {
       "geometry": {
         "coordinates": [
+          -77.707714,
+          39.141797
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "acres": 0.19,
+        "address": "300 N Old Dominion Ln",
+        "basement": 0,
+        "baths": 4,
+        "beds": 6,
+        "city": "Purcellville",
+        "county": null,
+        "detached_adu": 0,
+        "detached_garage": 0,
+        "east_of_i95": 0,
+        "fenced": 0,
+        "first_seen_at": "2026-12-14T05:04:05-05:00",
+        "id": 2405,
+        "in_default": 0,
+        "meets_must_haves": 0,
+        "multigenerational": 0,
+        "photo_url": "https://ap.rdcpix.com/13b9eb99dd53a5cedf23f44a6d3a347fl-m3468278838s.jpg",
+        "pier_or_dock": 0,
+        "price": 810000,
+        "property_type": "single_family",
+        "sqft": 4073,
+        "state": "VA",
+        "status": "active",
+        "url": "https://www.realtor.com/realestateandhomes-detail/300-N-Old-Dominion-Ln_Purcellville_VA_20132_M57395-53456",
+        "walkout_basement": 0,
+        "waterfront": 0,
+        "zip": "20132"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -77.41048,
+          39.04651
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "acres": 0.2,
+        "address": "104 Environs Rd",
+        "basement": 0,
+        "baths": null,
+        "beds": 5,
+        "city": "Sterling",
+        "county": null,
+        "detached_adu": 0,
+        "detached_garage": 0,
+        "east_of_i95": 1,
+        "fenced": 0,
+        "first_seen_at": "2026-12-14T05:04:06-05:00",
+        "id": 2406,
+        "in_default": 0,
+        "meets_must_haves": 0,
+        "multigenerational": 0,
+        "photo_url": "https://photos.zillowstatic.com/fp/d27a9c027d82563aa044476c3c0fd5f7-p_e.jpg",
+        "pier_or_dock": 0,
+        "price": 780000,
+        "property_type": "SINGLE_FAMILY",
+        "sqft": 2299,
+        "state": "VA",
+        "status": "active",
+        "url": "https://www.zillow.com/homedetails/104-Environs-Rd-Sterling-VA-20165/12386730_zpid/",
+        "walkout_basement": 0,
+        "waterfront": 0,
+        "zip": "20165"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -76.35408,
+          36.778572
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "acres": 0.22,
+        "address": "824 Drawbridge Dr",
+        "basement": 0,
+        "baths": null,
+        "beds": 4,
+        "city": "Chesapeake",
+        "county": null,
+        "detached_adu": 0,
+        "detached_garage": 0,
+        "east_of_i95": 1,
+        "fenced": 0,
+        "first_seen_at": "2026-12-14T05:04:06-05:00",
+        "id": 2407,
+        "in_default": 0,
+        "meets_must_haves": 0,
+        "multigenerational": 0,
+        "photo_url": "https://photos.zillowstatic.com/fp/320ef3ca9b2f389375bed09ea888d20e-p_e.jpg",
+        "pier_or_dock": 0,
+        "price": 279900,
+        "property_type": "SINGLE_FAMILY",
+        "sqft": 1946,
+        "state": "VA",
+        "status": "active",
+        "url": "https://www.zillow.com/homedetails/824-Drawbridge-Dr-Chesapeake-VA-23323/61382938_zpid/",
+        "walkout_basement": 0,
+        "waterfront": 0,
+        "zip": "23323"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -79.124146,
+          38.147957
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "acres": 0.68,
+        "address": "22 Farm Wood Ct",
+        "basement": 0,
+        "baths": null,
+        "beds": 3,
+        "city": "Staunton",
+        "county": null,
+        "detached_adu": 0,
+        "detached_garage": 0,
+        "east_of_i95": 0,
+        "fenced": 0,
+        "first_seen_at": "2026-12-14T05:04:06-05:00",
+        "id": 2408,
+        "in_default": 0,
+        "meets_must_haves": 0,
+        "multigenerational": 0,
+        "photo_url": "https://photos.zillowstatic.com/fp/ceb29cee51f83244cc0511f75c752c06-p_e.jpg",
+        "pier_or_dock": 0,
+        "price": 669420,
+        "property_type": "SINGLE_FAMILY",
+        "sqft": 2601,
+        "state": "VA",
+        "status": "active",
+        "url": "https://www.zillow.com/homedetails/22-Farm-Wood-Ct-Staunton-VA-24401/300506745_zpid/",
+        "walkout_basement": 0,
+        "waterfront": 0,
+        "zip": "24401"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -76.11924,
+          36.782326
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "acres": 0.29,
+        "address": "3904 Peridot Pl",
+        "basement": 0,
+        "baths": null,
+        "beds": 5,
+        "city": "Virginia Beach",
+        "county": null,
+        "detached_adu": 0,
+        "detached_garage": 0,
+        "east_of_i95": 1,
+        "fenced": 0,
+        "first_seen_at": "2026-12-14T05:04:06-05:00",
+        "id": 2409,
+        "in_default": 0,
+        "meets_must_haves": 0,
+        "multigenerational": 0,
+        "photo_url": "https://photos.zillowstatic.com/fp/c9a02a4e98846d0ae373cf8bbc018ba3-p_e.jpg",
+        "pier_or_dock": 0,
+        "price": 439000,
+        "property_type": "SINGLE_FAMILY",
+        "sqft": 1900,
+        "state": "VA",
+        "status": "active",
+        "url": "https://www.zillow.com/homedetails/3904-Peridot-Pl-Virginia-Beach-VA-23456/60683008_zpid/",
+        "walkout_basement": 0,
+        "waterfront": 0,
+        "zip": "23456"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -77.23453,
+          37.65754
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "acres": 1.72,
+        "address": "4031 Spring Run Rd",
+        "basement": 0,
+        "baths": null,
+        "beds": 3,
+        "city": "Mechanicsville",
+        "county": null,
+        "detached_adu": 0,
+        "detached_garage": 0,
+        "east_of_i95": 1,
+        "fenced": 0,
+        "first_seen_at": "2026-12-14T05:04:06-05:00",
+        "id": 2410,
+        "in_default": 0,
+        "meets_must_haves": 0,
+        "multigenerational": 0,
+        "photo_url": "https://photos.zillowstatic.com/fp/12fb3c3348cf913da0a94356bb16b96a-p_e.jpg",
+        "pier_or_dock": 0,
+        "price": 449900,
+        "property_type": "SINGLE_FAMILY",
+        "sqft": 2860,
+        "state": "VA",
+        "status": "active",
+        "url": "https://www.zillow.com/homedetails/4031-Spring-Run-Rd-Mechanicsville-VA-23116/12292458_zpid/",
+        "walkout_basement": 0,
+        "waterfront": 0,
+        "zip": "23116"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -77.558426,
+          39.2143
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "acres": 4.5,
+        "address": "14388 Waterford Woods Ct",
+        "basement": 0,
+        "baths": null,
+        "beds": 5,
+        "city": "Leesburg",
+        "county": null,
+        "detached_adu": 0,
+        "detached_garage": 0,
+        "east_of_i95": 0,
+        "fenced": 0,
+        "first_seen_at": "2026-12-14T05:04:06-05:00",
+        "id": 2411,
+        "in_default": 0,
+        "meets_must_haves": 0,
+        "multigenerational": 0,
+        "photo_url": "https://photos.zillowstatic.com/fp/441d80f51cd4b0184b5c507657d9a3a8-p_e.jpg",
+        "pier_or_dock": 0,
+        "price": 1080000,
+        "property_type": "SINGLE_FAMILY",
+        "sqft": 4722,
+        "state": "VA",
+        "status": "active",
+        "url": "https://www.zillow.com/homedetails/14388-Waterford-Woods-Ct-Leesburg-VA-20176/68459299_zpid/",
+        "walkout_basement": 0,
+        "waterfront": 0,
+        "zip": "20176"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -76.27465,
+          36.69275
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "acres": 0.35,
+        "address": "916 Forest Lakes Dr",
+        "basement": 0,
+        "baths": null,
+        "beds": 4,
+        "city": "Chesapeake",
+        "county": null,
+        "detached_adu": 0,
+        "detached_garage": 0,
+        "east_of_i95": 1,
+        "fenced": 0,
+        "first_seen_at": "2026-12-14T05:04:06-05:00",
+        "id": 2412,
+        "in_default": 0,
+        "meets_must_haves": 0,
+        "multigenerational": 0,
+        "photo_url": "https://photos.zillowstatic.com/fp/685bb4a094dc8ca7f20a0a5560c92c88-p_e.jpg",
+        "pier_or_dock": 0,
+        "price": 719000,
+        "property_type": "SINGLE_FAMILY",
+        "sqft": 3194,
+        "state": "VA",
+        "status": "active",
+        "url": "https://www.zillow.com/homedetails/916-Forest-Lakes-Dr-Chesapeake-VA-23322/61412681_zpid/",
+        "walkout_basement": 0,
+        "waterfront": 0,
+        "zip": "23322"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -76.02681,
+          36.575768
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "acres": 3.15,
+        "address": "1907 Clifton Rd",
+        "basement": 0,
+        "baths": null,
+        "beds": 4,
+        "city": "Virginia Beach",
+        "county": null,
+        "detached_adu": 0,
+        "detached_garage": 0,
+        "east_of_i95": 1,
+        "fenced": 0,
+        "first_seen_at": "2026-12-14T05:04:06-05:00",
+        "id": 2413,
+        "in_default": 0,
+        "meets_must_haves": 0,
+        "multigenerational": 0,
+        "photo_url": "https://photos.zillowstatic.com/fp/a60ad03f57f9044d488744324026180a-p_e.jpg",
+        "pier_or_dock": 0,
+        "price": 1200000,
+        "property_type": "SINGLE_FAMILY",
+        "sqft": 2454,
+        "state": "VA",
+        "status": "active",
+        "url": "https://www.zillow.com/homedetails/1907-Clifton-Rd-Virginia-Beach-VA-23457/60726577_zpid/",
+        "walkout_basement": 0,
+        "waterfront": 0,
+        "zip": "23457"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
           -80.723374,
           36.984607
         ],
@@ -91195,7 +91702,7 @@
           "Public syndicated/record evidence is not an on-site inspection, title survey or bedroom/septic permit verification. No owner has been contacted.",
           "Separate independent county-assessor verification was not completed; syndication can share an underlying MLS/public-record feed."
         ],
-        "checked_on": "2026-12-02",
+        "checked_on": "2026-12-14",
         "city": "Powhatan",
         "coordinate_source": "https://homefinder.com/realestateandhomes-detail/3768-Tilmans-Farm-Dr_Powhatan_VA_23139_M51657-41369",
         "county": "Powhatan",
@@ -91326,6 +91833,19 @@
               "recently_sold",
               "off_market"
             ]
+          },
+          {
+            "date": "2026-12-14",
+            "hf_status": "sold",
+            "models_observed": [
+              932179,
+              969700,
+              894000
+            ],
+            "suggest_status": [
+              "recently_sold",
+              "off_market"
+            ]
           }
         ],
         "url": "https://www.realtor.com/realestateandhomes-detail/3768-Tilmans-Farm-Dr_Powhatan_VA_23139_M51657-41369",
@@ -91368,7 +91888,7 @@
           "Purchased in 2026; lower-priority outreach prospect than long-held properties. No assumption of willingness to resell.",
           "Separate independent county-assessor verification was not completed; syndication can share an underlying MLS/public-record feed."
         ],
-        "checked_on": "2026-12-02",
+        "checked_on": "2026-12-14",
         "city": "Powhatan",
         "coordinate_source": "https://homefinder.com/realestateandhomes-detail/3635-Aston-Trl_Powhatan_VA_23139_M68592-42141",
         "county": "Powhatan",
@@ -91500,6 +92020,19 @@
               "recently_sold",
               "off_market"
             ]
+          },
+          {
+            "date": "2026-12-14",
+            "hf_status": "sold",
+            "models_observed": [
+              818782,
+              804000,
+              833300
+            ],
+            "suggest_status": [
+              "recently_sold",
+              "off_market"
+            ]
           }
         ],
         "url": "https://www.realtor.com/realestateandhomes-detail/3635-Aston-Trl_Powhatan_VA_23139_M68592-42141",
@@ -91542,7 +92075,7 @@
           "Purchased in 2026; lower-priority outreach prospect than long-held properties. No assumption of willingness to resell.",
           "Separate independent county-assessor verification was not completed; syndication can share an underlying MLS/public-record feed."
         ],
-        "checked_on": "2026-12-02",
+        "checked_on": "2026-12-14",
         "city": "Powhatan",
         "coordinate_source": "https://homefinder.com/realestateandhomes-detail/2925-Mill-Mount-Pkwy_Powhatan_VA_23139_M57324-13069",
         "county": "Powhatan",
@@ -91674,6 +92207,19 @@
               "recently_sold",
               "off_market"
             ]
+          },
+          {
+            "date": "2026-12-14",
+            "hf_status": "sold",
+            "models_observed": [
+              928000,
+              911502,
+              936500
+            ],
+            "suggest_status": [
+              "recently_sold",
+              "off_market"
+            ]
           }
         ],
         "url": "https://www.realtor.com/realestateandhomes-detail/2925-Mill-Mount-Pkwy_Powhatan_VA_23139_M57324-13069",
@@ -91716,7 +92262,7 @@
           "Purchased in 2026; lower-priority outreach prospect than long-held properties. No assumption of willingness to resell.",
           "Separate independent county-assessor verification was not completed; syndication can share an underlying MLS/public-record feed."
         ],
-        "checked_on": "2026-12-02",
+        "checked_on": "2026-12-14",
         "city": "Powhatan",
         "coordinate_source": "https://homefinder.com/realestateandhomes-detail/3613-Archers-Rdg_Powhatan_VA_23139_M63027-92776",
         "county": "Powhatan",
@@ -91847,6 +92393,19 @@
               "recently_sold",
               "off_market"
             ]
+          },
+          {
+            "date": "2026-12-14",
+            "hf_status": "sold",
+            "models_observed": [
+              852300,
+              860373,
+              772000
+            ],
+            "suggest_status": [
+              "recently_sold",
+              "off_market"
+            ]
           }
         ],
         "url": "https://www.realtor.com/realestateandhomes-detail/3613-Archers-Rdg_Powhatan_VA_23139_M63027-92776",
@@ -91889,7 +92448,7 @@
           "Purchased in 2026; lower-priority outreach prospect than long-held properties. No assumption of willingness to resell.",
           "Pond access is shared/community context. All bedrooms upstairs; no verified first-floor bedroom or lower apartment."
         ],
-        "checked_on": "2026-12-02",
+        "checked_on": "2026-12-14",
         "city": "Powhatan",
         "coordinate_source": "https://homefinder.com/realestateandhomes-detail/3765-Tilmans-Farm-Dr_Powhatan_VA_23139_M59430-09208",
         "county": "Powhatan",
@@ -92021,6 +92580,19 @@
               986684,
               936600,
               926000
+            ],
+            "suggest_status": [
+              "recently_sold",
+              "off_market"
+            ]
+          },
+          {
+            "date": "2026-12-14",
+            "hf_status": "sold",
+            "models_observed": [
+              936600,
+              982291,
+              913000
             ],
             "suggest_status": [
               "recently_sold",
@@ -92454,7 +93026,7 @@
           "Separate independent county-assessor verification was not completed; syndication can share an underlying MLS/public-record feed.",
           "No preferred waterfront, dock or multigenerational layout documented; retained as an otherwise-qualified physical/budget match, not represented as ideal."
         ],
-        "checked_on": "2026-12-02",
+        "checked_on": "2026-12-14",
         "city": "Powhatan",
         "coordinate_source": "https://homefinder.com/realestateandhomes-detail/3629-Walkers-Crk_Powhatan_VA_23139_M90474-44100",
         "county": "Powhatan",
@@ -92579,6 +93151,19 @@
               852000,
               862000,
               823280
+            ],
+            "suggest_status": [
+              "recently_sold",
+              "off_market"
+            ]
+          },
+          {
+            "date": "2026-12-14",
+            "hf_status": "sold",
+            "models_observed": [
+              835290,
+              852000,
+              825000
             ],
             "suggest_status": [
               "recently_sold",
@@ -93380,7 +93965,7 @@
           "Historical sale 2022-03-11 for $600,000 is shown separately and is not a current value.",
           "Acreage 2.26 ac—close to minimum. Community well per record. HOA applies."
         ],
-        "checked_on": "2026-12-02",
+        "checked_on": "2026-12-14",
         "city": "Heathsville",
         "coordinate_source": "https://homefinder.com/realestateandhomes-detail/220-Ruddy-Duck-Rd_Heathsville_VA_22473_M57415-20235",
         "county": "Northumberland",
@@ -93511,6 +94096,19 @@
               780000,
               755013,
               762000
+            ],
+            "suggest_status": [
+              "recently_sold",
+              "off_market"
+            ]
+          },
+          {
+            "date": "2026-12-14",
+            "hf_status": "sold",
+            "models_observed": [
+              744495,
+              733000,
+              780000
             ],
             "suggest_status": [
               "recently_sold",
@@ -96893,7 +97491,7 @@
           "The lake is not named in the record; no private dock is documented (only community ramp/docks nearby).",
           "Historical sale 2023-05-24 for $800,000; models range $840,000 to $913,654."
         ],
-        "checked_on": "2026-12-02",
+        "checked_on": "2026-12-14",
         "city": "Pittsville",
         "coordinate_source": "https://homefinder.com/realestateandhomes-detail/485-Reservoir-View-Ct_Pittsville_VA_24139_M66109-44302",
         "county": "Pittsylvania",
@@ -97017,6 +97615,19 @@
               1048463,
               840000,
               833000
+            ],
+            "suggest_status": [
+              "recently_sold",
+              "off_market"
+            ]
+          },
+          {
+            "date": "2026-12-14",
+            "hf_status": "sold",
+            "models_observed": [
+              833000,
+              761000,
+              1094385
             ],
             "suggest_status": [
               "recently_sold",
@@ -97591,7 +98202,7 @@
           "Purchased 2026-01-29 for $1,100,000, so the owner bought very recently; models ($1,096,900 to $1,130,860) are close to the $1.2M ceiling.",
           "Conditioned crawlspace; no basement. Not waterfront."
         ],
-        "checked_on": "2026-12-02",
+        "checked_on": "2026-12-14",
         "city": "Williamsburg",
         "coordinate_source": "https://homefinder.com/realestateandhomes-detail/405-Skimino-Landing-Dr_Williamsburg_VA_23188_M55317-91057",
         "county": "York",
@@ -97720,6 +98331,19 @@
               "recently_sold",
               "off_market"
             ]
+          },
+          {
+            "date": "2026-12-14",
+            "hf_status": "sold",
+            "models_observed": [
+              1118000,
+              1102441,
+              1158600
+            ],
+            "suggest_status": [
+              "recently_sold",
+              "off_market"
+            ]
           }
         ],
         "url": "https://www.realtor.com/realestateandhomes-detail/405-Skimino-Landing-Dr_Williamsburg_VA_23188_M55317-91057",
@@ -97764,7 +98388,7 @@
           "Historical sale 2021-10-28 for $750,000; models range $921,200 to $990,664.",
           "The page shows a later list date (2025-03-13) after the last sale; that listing is no longer shown for sale, but its outcome is not labeled expired/withdrawn."
         ],
-        "checked_on": "2026-12-02",
+        "checked_on": "2026-12-14",
         "city": "Williamsburg",
         "coordinate_source": "https://homefinder.com/realestateandhomes-detail/501-Lakeshead-Dr_Williamsburg_VA_23185_M64203-11553",
         "county": "York",
@@ -97893,6 +98517,19 @@
               "recently_sold",
               "off_market"
             ]
+          },
+          {
+            "date": "2026-12-14",
+            "hf_status": "sold",
+            "models_observed": [
+              965000,
+              967057,
+              908000
+            ],
+            "suggest_status": [
+              "recently_sold",
+              "off_market"
+            ]
           }
         ],
         "url": "https://www.realtor.com/realestateandhomes-detail/501-Lakeshead-Dr_Williamsburg_VA_23185_M64203-11553",
@@ -97937,7 +98574,7 @@
           "No basement documented; not waterfront.",
           "Historical sale 2022-06-15 for $851,445; models range $832,000 to $918,321."
         ],
-        "checked_on": "2026-12-02",
+        "checked_on": "2026-12-14",
         "city": "Williamsburg",
         "coordinate_source": "https://homefinder.com/realestateandhomes-detail/209-Cliftons-Blf_Williamsburg_VA_23188_M62464-14144",
         "county": "York",
@@ -98061,6 +98698,19 @@
               919870,
               832000,
               856900
+            ],
+            "suggest_status": [
+              "recently_sold",
+              "off_market"
+            ]
+          },
+          {
+            "date": "2026-12-14",
+            "hf_status": "sold",
+            "models_observed": [
+              885000,
+              856900,
+              900566
             ],
             "suggest_status": [
               "recently_sold",
@@ -98285,7 +98935,7 @@
           "Historical sale 2022-01-21 for $560,000; models range $558,000 to $688,348.",
           "The page shows a later list date (2024-03-18, $575,000) after the last sale; that listing is no longer shown for sale, but its outcome is not labeled expired/withdrawn."
         ],
-        "checked_on": "2026-12-02",
+        "checked_on": "2026-12-14",
         "city": "Fluvanna",
         "coordinate_source": "https://homefinder.com/realestateandhomes-detail/27-Redbud-Ct_Fluvanna_VA_22963_M67403-06037",
         "county": "Fluvanna",
@@ -98414,6 +99064,19 @@
               "recently_sold",
               "off_market"
             ]
+          },
+          {
+            "date": "2026-12-14",
+            "hf_status": "sold",
+            "models_observed": [
+              656300,
+              566000,
+              679443
+            ],
+            "suggest_status": [
+              "recently_sold",
+              "off_market"
+            ]
           }
         ],
         "url": "https://www.realtor.com/realestateandhomes-detail/27-Redbud-Ct_Palmyra_VA_22963_M67403-06037",
@@ -98459,7 +99122,7 @@
           "Historical sale 2023-12-18 for $800,000; models range $652,800 to $842,503.",
           "The page shows a later list date (2024-09-25) after the last sale; that listing is no longer shown for sale, but its outcome is not labeled expired/withdrawn."
         ],
-        "checked_on": "2026-12-02",
+        "checked_on": "2026-12-14",
         "city": "Big Stone Gap",
         "coordinate_source": "https://homefinder.com/realestateandhomes-detail/2731-Hillcrest-Farms-Rd_Big-Stone-Gap_VA_24219_M69037-20863",
         "county": "Wise",
@@ -98588,6 +99251,19 @@
               "recently_sold",
               "off_market"
             ]
+          },
+          {
+            "date": "2026-12-14",
+            "hf_status": "sold",
+            "models_observed": [
+              863000,
+              917742,
+              698500
+            ],
+            "suggest_status": [
+              "recently_sold",
+              "off_market"
+            ]
           }
         ],
         "url": "https://www.realtor.com/realestateandhomes-detail/2731-Hillcrest-Farms-Rd_Big-Stone-Gap_VA_24219_M69037-20863",
@@ -98633,7 +99309,7 @@
           "Historical sale 2025-05-19 for $889,000; models range $883,000 to $977,000.",
           "The page shows a later list date (2026-01-28, $889,000) after the last sale; that listing is no longer shown for sale, but its outcome is not labeled expired/withdrawn."
         ],
-        "checked_on": "2026-12-02",
+        "checked_on": "2026-12-14",
         "city": "Powhatan",
         "coordinate_source": "https://homefinder.com/realestateandhomes-detail/3756-Mill-Mount-Pl_Powhatan_VA_23139_M69589-17134",
         "county": "Powhatan",
@@ -98762,6 +99438,19 @@
               "recently_sold",
               "off_market"
             ]
+          },
+          {
+            "date": "2026-12-14",
+            "hf_status": "sold",
+            "models_observed": [
+              899200,
+              935000,
+              881459
+            ],
+            "suggest_status": [
+              "recently_sold",
+              "off_market"
+            ]
           }
         ],
         "url": "https://www.realtor.com/realestateandhomes-detail/3756-Mill-Mount-Pl_Powhatan_VA_23139_M69589-17134",
@@ -98807,7 +99496,7 @@
           "Historical sale 2023-07-14 for $650,000; models range $754,700 to $759,000.",
           "The page shows a later list date (2024-08-27) after the last sale; that listing is no longer shown for sale, but its outcome is not labeled expired/withdrawn."
         ],
-        "checked_on": "2026-12-02",
+        "checked_on": "2026-12-14",
         "city": "Powhatan",
         "coordinate_source": "https://homefinder.com/realestateandhomes-detail/3530-Timberview-Rd_Powhatan_VA_23139_M51160-46913",
         "county": "Powhatan",
@@ -98931,6 +99620,19 @@
               764288,
               744700,
               759000
+            ],
+            "suggest_status": [
+              "recently_sold",
+              "off_market"
+            ]
+          },
+          {
+            "date": "2026-12-14",
+            "hf_status": "sold",
+            "models_observed": [
+              752000,
+              771766,
+              744700
             ],
             "suggest_status": [
               "recently_sold",
@@ -99511,7 +100213,7 @@
           "No dock documented; whether the frontage is on the river or a bay/cove is not established.",
           "Historical sale 2017-09-13 for $649,000 is old; models range $864,700 to $1,014,000."
         ],
-        "checked_on": "2026-12-02",
+        "checked_on": "2026-12-14",
         "city": "Port Royal",
         "coordinate_source": "https://homefinder.com/realestateandhomes-detail/30139-Goose-Point-Ct_Port-Royal_VA_22535_M62468-35136",
         "county": "Caroline",
@@ -99634,6 +100336,19 @@
             "models_observed": [
               976233,
               1014000,
+              800200
+            ],
+            "suggest_status": [
+              "recently_sold",
+              "off_market"
+            ]
+          },
+          {
+            "date": "2026-12-14",
+            "hf_status": "sold",
+            "models_observed": [
+              985893,
+              1067000,
               800200
             ],
             "suggest_status": [
@@ -103674,7 +104389,7 @@
           "Historical sale 2019-06-21 for $625,000 is old.",
           "Page shows a list date of 2024-03-18T21:56:14Z ($689,400); that same timestamp recurs on many unrelated records, so it is treated as a data artifact, not a documented current listing."
         ],
-        "checked_on": "2026-12-02",
+        "checked_on": "2026-12-14",
         "city": "Powhatan",
         "coordinate_source": "https://homefinder.com/realestateandhomes-detail/2115-Stemcreek-Trl_Powhatan_VA_23139_M68259-54177",
         "county": "Powhatan",
@@ -103781,6 +104496,18 @@
             "models_observed": [
               1189220,
               1043000
+            ],
+            "suggest_status": [
+              "recently_sold",
+              "off_market"
+            ]
+          },
+          {
+            "date": "2026-12-14",
+            "hf_status": "sold",
+            "models_observed": [
+              1168669,
+              1073000
             ],
             "suggest_status": [
               "recently_sold",
@@ -104497,7 +105224,7 @@
           "No basement documented.",
           "Historical sale 2017-08-03 for $565,000 is old; models observed 2026-11-15 range $978,500 to $1,007,000."
         ],
-        "checked_on": "2026-12-02",
+        "checked_on": "2026-12-14",
         "city": "Powhatan",
         "coordinate_source": "https://homefinder.com/realestateandhomes-detail/3575-Aston-Trl_Powhatan_VA_23139_M51219-72198",
         "county": "Powhatan",
@@ -104613,6 +105340,19 @@
               "recently_sold",
               "off_market"
             ]
+          },
+          {
+            "date": "2026-12-14",
+            "hf_status": "sold",
+            "models_observed": [
+              977700,
+              939219,
+              985000
+            ],
+            "suggest_status": [
+              "recently_sold",
+              "off_market"
+            ]
           }
         ],
         "url": "https://www.realtor.com/realestateandhomes-detail/3575-Aston-Trl_Powhatan_VA_23139_M51219-72198",
@@ -104658,7 +105398,7 @@
           "The above-garage apartment is described as nearly finished; not counted as an ADU.",
           "Historical sale 2017-06-19 for $485,000 is old; models observed 2026-11-15 range $896,000 to $1,098,524."
         ],
-        "checked_on": "2026-12-02",
+        "checked_on": "2026-12-14",
         "city": "Powhatan",
         "coordinate_source": "https://homefinder.com/realestateandhomes-detail/2159-Hunters-Mill-Rd_Powhatan_VA_23139_M51715-35901",
         "county": "Powhatan",
@@ -104769,6 +105509,19 @@
               953904,
               904600,
               896000
+            ],
+            "suggest_status": [
+              "recently_sold",
+              "off_market"
+            ]
+          },
+          {
+            "date": "2026-12-14",
+            "hf_status": "sold",
+            "models_observed": [
+              904600,
+              866000,
+              921971
             ],
             "suggest_status": [
               "recently_sold",
@@ -105331,7 +106084,7 @@
           "Historical sale 2020-06-02 for $637,000 is old; models observed 2026-11-15 range $779,200 to $944,000.",
           "The page also shows a later list date (2020-11-02, $624,900) after the last sale; outcome not labeled."
         ],
-        "checked_on": "2026-12-02",
+        "checked_on": "2026-12-14",
         "city": "Blacksburg",
         "coordinate_source": "https://homefinder.com/realestateandhomes-detail/3831-Mountain-Laurel-Rdg_Blacksburg_VA_24060_M55035-91530",
         "county": "Montgomery",
@@ -105447,6 +106200,19 @@
               "recently_sold",
               "off_market"
             ]
+          },
+          {
+            "date": "2026-12-14",
+            "hf_status": "sold",
+            "models_observed": [
+              875586,
+              764300,
+              897000
+            ],
+            "suggest_status": [
+              "recently_sold",
+              "off_market"
+            ]
           }
         ],
         "url": "https://www.realtor.com/realestateandhomes-detail/3831-Mountain-Laurel-Rdg_Blacksburg_VA_24060_M55035-91530",
@@ -105492,7 +106258,7 @@
           "Lower suite has a wet bar; no second kitchen documented.",
           "Historical sale 2022-01-20 for $670,000; models observed 2026-11-15 range $850,183 to $912,000."
         ],
-        "checked_on": "2026-12-02",
+        "checked_on": "2026-12-14",
         "city": "Bent Mountain",
         "coordinate_source": "https://homefinder.com/realestateandhomes-detail/252-Cobble-Ln_Bent-Mountain_VA_24059_M69014-28718",
         "county": "Roanoke",
@@ -105603,6 +106369,19 @@
               887200,
               854862,
               912000
+            ],
+            "suggest_status": [
+              "recently_sold",
+              "off_market"
+            ]
+          },
+          {
+            "date": "2026-12-14",
+            "hf_status": "sold",
+            "models_observed": [
+              887200,
+              894000,
+              854706
             ],
             "suggest_status": [
               "recently_sold",
@@ -105828,7 +106607,7 @@
           "Only one reference model is displayed ($1,038,000); no corroborating model.",
           "Historical sale 2017-05-26 for $600,000 is old."
         ],
-        "checked_on": "2026-12-02",
+        "checked_on": "2026-12-14",
         "city": "Powhatan",
         "coordinate_source": "https://homefinder.com/realestateandhomes-detail/3661-Anderson-Hwy_Powhatan_VA_23139_M59836-93864",
         "county": "Powhatan",
@@ -105931,6 +106710,17 @@
             "hf_status": "sold",
             "models_observed": [
               1038000
+            ],
+            "suggest_status": [
+              "recently_sold",
+              "off_market"
+            ]
+          },
+          {
+            "date": "2026-12-14",
+            "hf_status": "sold",
+            "models_observed": [
+              1022000
             ],
             "suggest_status": [
               "recently_sold",
@@ -106493,7 +107283,7 @@
           "Historical sale 2019-07-02 for $495,000 (new construction) is old; models observed 2026-11-15 range $781,100 to $874,000.",
           "Page shows a list date of 2024-03-18T21:56:14Z ($495,000); that same timestamp recurs on many unrelated records, so it is treated as a data artifact, not a documented current listing."
         ],
-        "checked_on": "2026-12-02",
+        "checked_on": "2026-12-14",
         "city": "Powhatan",
         "coordinate_source": "https://homefinder.com/realestateandhomes-detail/3731-Mill-Mt_Powhatan_VA_23139_M69261-12925",
         "county": "Powhatan",
@@ -106604,6 +107394,19 @@
               817344,
               784200,
               874000
+            ],
+            "suggest_status": [
+              "recently_sold",
+              "off_market"
+            ]
+          },
+          {
+            "date": "2026-12-14",
+            "hf_status": "sold",
+            "models_observed": [
+              819705,
+              784200,
+              831000
             ],
             "suggest_status": [
               "recently_sold",
@@ -107345,7 +108148,7 @@
           "Historical sale 2018-08-14 for $499,000 is old; models observed 2026-11-15 range $823,500 to $846,000.",
           "Page shows a list date of 2024-03-18T21:56:14Z ($499,000); that same timestamp recurs on many unrelated records, so it is treated as a data artifact, not a documented current listing."
         ],
-        "checked_on": "2026-12-02",
+        "checked_on": "2026-12-14",
         "city": "Sandy Hook",
         "coordinate_source": "https://homefinder.com/realestateandhomes-detail/3126-Rock-Cress-Ln_Sandy-Hook_VA_23153_M51977-95858",
         "county": "Goochland",
@@ -107456,6 +108259,19 @@
               817000,
               846000,
               786579
+            ],
+            "suggest_status": [
+              "recently_sold",
+              "off_market"
+            ]
+          },
+          {
+            "date": "2026-12-14",
+            "hf_status": "sold",
+            "models_observed": [
+              817000,
+              832000,
+              759350
             ],
             "suggest_status": [
               "recently_sold",
@@ -107681,7 +108497,7 @@
           "Historical sale 2021-04-19 for $875,000; models observed 2026-11-15 range $862,000 to $1,057,831.",
           "Page shows a list date of 2025-03-13T19:14:00Z ($900,000); that same timestamp recurs on many unrelated records, so it is treated as a data artifact, not a documented current listing."
         ],
-        "checked_on": "2026-12-02",
+        "checked_on": "2026-12-14",
         "city": "Columbia",
         "coordinate_source": "https://homefinder.com/realestateandhomes-detail/3501-Tabscott-Rd_Columbia_VA_23038_M57241-88393",
         "county": "Goochland",
@@ -107792,6 +108608,19 @@
               1057831,
               862000,
               877900
+            ],
+            "suggest_status": [
+              "recently_sold",
+              "off_market"
+            ]
+          },
+          {
+            "date": "2026-12-14",
+            "hf_status": "sold",
+            "models_observed": [
+              877900,
+              1159046,
+              865000
             ],
             "suggest_status": [
               "recently_sold",
@@ -110316,7 +111145,7 @@
           "Purchased 2024-08-02 for $760,000 (recent buyer); models widely spread, $640,700 to $853,000 (best $840,177).",
           "The page also shows a later list date (2024-10-02, $789,950) after the last sale; outcome not labeled."
         ],
-        "checked_on": "2026-12-02",
+        "checked_on": "2026-12-14",
         "city": "Sandston",
         "coordinate_source": "https://homefinder.com/realestateandhomes-detail/4636-Old-Williamsburg-Rd_Sandston_VA_23150_M52755-66395",
         "county": "Henrico",
@@ -110419,6 +111248,19 @@
               "recently_sold",
               "off_market"
             ]
+          },
+          {
+            "date": "2026-12-14",
+            "hf_status": "sold",
+            "models_observed": [
+              792000,
+              809135,
+              640700
+            ],
+            "suggest_status": [
+              "recently_sold",
+              "off_market"
+            ]
           }
         ],
         "url": "https://www.realtor.com/realestateandhomes-detail/4636-Old-Williamsburg-Rd_Sandston_VA_23150_M52755-66395",
@@ -110464,7 +111306,7 @@
           "Purchased new 2023-06-23 for $1,001,115; models range $1,071,800 to $1,116,804 (best $1,097,000), close to the $1.2M ceiling.",
           "Narrative is the builder's pre-construction description."
         ],
-        "checked_on": "2026-12-02",
+        "checked_on": "2026-12-14",
         "city": "Williamsburg",
         "coordinate_source": "https://homefinder.com/realestateandhomes-detail/3400-Anthem-Rdg_Williamsburg_VA_23188_M67985-92172",
         "county": "James City",
@@ -110567,6 +111409,19 @@
               "recently_sold",
               "off_market"
             ]
+          },
+          {
+            "date": "2026-12-14",
+            "hf_status": "sold",
+            "models_observed": [
+              1109000,
+              1115121,
+              1071800
+            ],
+            "suggest_status": [
+              "recently_sold",
+              "off_market"
+            ]
           }
         ],
         "url": "https://www.realtor.com/realestateandhomes-detail/3400-Anthem-Rdg_Williamsburg_VA_23188_M67985-92172",
@@ -110612,7 +111467,7 @@
           "Purchased new 2023-04-14 for $949,990; models range $1,027,900 to $1,094,306 (best $1,050,000).",
           "Narrative is the builder's pre-construction description; same plan as 3400 Anthem Rdg nearby."
         ],
-        "checked_on": "2026-12-02",
+        "checked_on": "2026-12-14",
         "city": "Williamsburg",
         "coordinate_source": "https://homefinder.com/realestateandhomes-detail/3428-Liberty-Ridge-Pkwy_Williamsburg_VA_23188_M56649-30194",
         "county": "James City",
@@ -110715,6 +111570,19 @@
               "recently_sold",
               "off_market"
             ]
+          },
+          {
+            "date": "2026-12-14",
+            "hf_status": "sold",
+            "models_observed": [
+              1048000,
+              1089777,
+              1027900
+            ],
+            "suggest_status": [
+              "recently_sold",
+              "off_market"
+            ]
           }
         ],
         "url": "https://www.realtor.com/realestateandhomes-detail/3428-Liberty-Ridge-Pkwy_Williamsburg_VA_23188_M56649-30194",
@@ -110764,7 +111632,7 @@
           "Historical sale 2020-12-29 for $599,950; models range $904,600 to $1,029,805 (best $972,000).",
           "Page shows a list date of 2025-03-13T19:14:00Z ($599,950); that same timestamp recurs on many unrelated records, so it is treated as a data artifact, not a documented current listing."
         ],
-        "checked_on": "2026-12-02",
+        "checked_on": "2026-12-14",
         "city": "Goochland",
         "coordinate_source": "https://homefinder.com/realestateandhomes-detail/2216-Parkers-Hill-Dr_Goochland_VA_23102_M61184-99330",
         "county": "Goochland",
@@ -110867,6 +111735,19 @@
               "recently_sold",
               "off_market"
             ]
+          },
+          {
+            "date": "2026-12-14",
+            "hf_status": "sold",
+            "models_observed": [
+              951000,
+              904600,
+              1020867
+            ],
+            "suggest_status": [
+              "recently_sold",
+              "off_market"
+            ]
           }
         ],
         "url": "https://www.realtor.com/realestateandhomes-detail/2216-Parkers-Hill-Dr_Maidens_VA_23102_M61184-99330",
@@ -110913,7 +111794,7 @@
           "Fence mentioned in record is the neighborhood entrance fence only; not counted as fenced.",
           "Historical sale 2017-12-05 for $450,000 is old; models range $781,400 to $843,000 (best $794,370)."
         ],
-        "checked_on": "2026-12-02",
+        "checked_on": "2026-12-14",
         "city": "Goochland",
         "coordinate_source": "https://homefinder.com/realestateandhomes-detail/2149-Thoroughbred-Pkwy_Goochland_VA_23063_M60986-73849",
         "county": "Goochland",
@@ -111010,6 +111891,19 @@
             "models_observed": [
               786198,
               843000,
+              781400
+            ],
+            "suggest_status": [
+              "recently_sold",
+              "off_market"
+            ]
+          },
+          {
+            "date": "2026-12-14",
+            "hf_status": "sold",
+            "models_observed": [
+              789422,
+              840000,
               781400
             ],
             "suggest_status": [
@@ -111670,7 +112564,7 @@
           "Purchased 2024-08-30 for $915,000; models range $953,000 to $1,018,600 (best $998,046).",
           "Latitude 38.166 (south of Fredericksburg)."
         ],
-        "checked_on": "2026-12-02",
+        "checked_on": "2026-12-14",
         "city": "Earlysville",
         "coordinate_source": "https://homefinder.com/realestateandhomes-detail/4802-Advance-Mills-Rd_Earlysville_VA_22936_M54430-69958",
         "county": "Albemarle",
@@ -111768,6 +112662,19 @@
               1018600,
               1013332,
               953000
+            ],
+            "suggest_status": [
+              "recently_sold",
+              "off_market"
+            ]
+          },
+          {
+            "date": "2026-12-14",
+            "hf_status": "sold",
+            "models_observed": [
+              1059889,
+              1018600,
+              1061000
             ],
             "suggest_status": [
               "recently_sold",
@@ -119005,7 +119912,7 @@
           "Latitude 38.290 (south of the 38.32 line).",
           "Models $974,300 to $1,124,000 (best $1,120,877)."
         ],
-        "checked_on": "2026-12-02",
+        "checked_on": "2026-12-14",
         "city": "King George",
         "coordinate_source": "https://homefinder.com/realestateandhomes-detail/2126-Percheron-Dr_King-George_VA_22485_M62862-37373",
         "county": "King George",
@@ -119090,6 +119997,19 @@
               1112970,
               974300,
               1124000
+            ],
+            "suggest_status": [
+              "recently_sold",
+              "off_market"
+            ]
+          },
+          {
+            "date": "2026-12-14",
+            "hf_status": "sold",
+            "models_observed": [
+              1107904,
+              1123000,
+              974300
             ],
             "suggest_status": [
               "recently_sold",
@@ -143362,7 +144282,7 @@
           "Narrative is from a 2017 listing; current condition not verified. Water property: None.",
           "Models $907,000 to $1,048,000 (best $934,413)."
         ],
-        "checked_on": "2026-12-02",
+        "checked_on": "2026-12-14",
         "city": "Earlysville",
         "coordinate_source": "https://homefinder.com/realestateandhomes-detail/385-Claymont-Dr_Earlysville_VA_22936_M53111-91199",
         "county": "Albemarle",
@@ -143433,6 +144353,19 @@
             "hf_status": "sold",
             "models_observed": [
               935060,
+              907000,
+              1048000
+            ],
+            "suggest_status": [
+              "recently_sold",
+              "off_market"
+            ]
+          },
+          {
+            "date": "2026-12-14",
+            "hf_status": "sold",
+            "models_observed": [
+              953762,
               907000,
               1048000
             ],
@@ -143608,7 +144541,7 @@
           "Models $840,700 to $857,826 (best $857,826).",
           "Page shows a list date of 2025-03-13T20:05:42Z ($649,000); that same timestamp recurs on many unrelated records, so it is treated as a data artifact, not a documented current listing."
         ],
-        "checked_on": "2026-12-02",
+        "checked_on": "2026-12-14",
         "city": "Chesterfield",
         "coordinate_source": "https://homefinder.com/realestateandhomes-detail/13518-Chesdin-Landing-Dr_Chesterfield_VA_23838_M61165-19129",
         "county": "Chesterfield",
@@ -143678,6 +144611,18 @@
             "hf_status": "sold",
             "models_observed": [
               858726,
+              840700
+            ],
+            "suggest_status": [
+              "recently_sold",
+              "off_market"
+            ]
+          },
+          {
+            "date": "2026-12-14",
+            "hf_status": "sold",
+            "models_observed": [
+              864836,
               840700
             ],
             "suggest_status": [
@@ -143849,7 +144794,7 @@
           "Record living area is small for 5 bd / 4 full + 2 half baths; counts not independently corroborated. Models differ ($693,800 to $987,000).",
           "Models $693,800 to $987,000 (best $699,053)."
         ],
-        "checked_on": "2026-12-02",
+        "checked_on": "2026-12-14",
         "city": "Earlysville",
         "coordinate_source": "https://homefinder.com/realestateandhomes-detail/335-Sienna-Ln_Earlysville_VA_22936_M63377-67214",
         "county": "Albemarle",
@@ -143921,6 +144866,19 @@
               701238,
               693800,
               987000
+            ],
+            "suggest_status": [
+              "recently_sold",
+              "off_market"
+            ]
+          },
+          {
+            "date": "2026-12-14",
+            "hf_status": "sold",
+            "models_observed": [
+              704407,
+              962000,
+              693800
             ],
             "suggest_status": [
               "recently_sold",
@@ -144465,7 +145423,7 @@
           "Models $668,000 to $767,450 (best $694,000).",
           "Page shows a list date of 2025-03-13T19:14:00Z ($475,000); that same timestamp recurs on many unrelated records, so it is treated as a data artifact, not a documented current listing."
         ],
-        "checked_on": "2026-12-02",
+        "checked_on": "2026-12-14",
         "city": "Hanover",
         "coordinate_source": "https://homefinder.com/realestateandhomes-detail/14603-Scotchtown-Rd_Montpelier_VA_23192_M54769-35804",
         "county": "Hanover",
@@ -144537,6 +145495,19 @@
               770802,
               668000,
               694000
+            ],
+            "suggest_status": [
+              "recently_sold",
+              "off_market"
+            ]
+          },
+          {
+            "date": "2026-12-14",
+            "hf_status": "sold",
+            "models_observed": [
+              694000,
+              687000,
+              764297
             ],
             "suggest_status": [
               "recently_sold",
@@ -144708,7 +145679,7 @@
           "Narrative does not state whether the in-law suite has a separate kitchen or entrance; flag rests on the \"complete two bedroom in law suite\" wording. Narrative is from a 2020 listing.",
           "Models $586,540 to $682,000 (best $593,900)."
         ],
-        "checked_on": "2026-12-02",
+        "checked_on": "2026-12-14",
         "city": "Forest",
         "coordinate_source": "https://homefinder.com/realestateandhomes-detail/212-Otterview-Rd_Forest_VA_24551_M55179-47294",
         "county": "Bedford",
@@ -144785,6 +145756,19 @@
               "recently_sold",
               "off_market"
             ]
+          },
+          {
+            "date": "2026-12-14",
+            "hf_status": "sold",
+            "models_observed": [
+              593900,
+              588071,
+              713000
+            ],
+            "suggest_status": [
+              "recently_sold",
+              "off_market"
+            ]
           }
         ],
         "url": "https://www.realtor.com/realestateandhomes-detail/212-Otterview-Rd_Forest_VA_24551_M55179-47294",
@@ -144801,130 +145785,6 @@
         "water_access_type": "None documented",
         "waterfront": 0,
         "year_built": 1979,
-        "zip": "24551"
-      },
-      "type": "Feature"
-    },
-    {
-      "geometry": {
-        "coordinates": [
-          -79.316411,
-          37.354018
-        ],
-        "type": "Point"
-      },
-      "properties": {
-        "acres": 2.296,
-        "added_to_pilot_on": "2026-11-24",
-        "address": "1214 Deer Hollow Rd",
-        "basement": 1,
-        "baths": 5.5,
-        "baths_full": 5,
-        "baths_half": 1,
-        "beds": 6,
-        "caveats": [
-          "Reference estimate observed November 24, 2026; model valuation date and provider names are not displayed. Not an appraisal, current asking price, or evidence of willingness to sell.",
-          "Physical facts come from the archived MLS record syndicated on the exact property page; not independently corroborated by county assessor, inspection, survey or septic permit. No owner has been contacted.",
-          "Historical sale 2019-03-12 for $700,000 is shown separately and is not a current value.",
-          "Terrace-level second kitchen is inside the main house; no separate entrance documented.",
-          "Lot differs between record (2.3 ac) and narrative (3.39 ac); record used. Creek is mentioned only as a backdrop; no frontage or dock documented.",
-          "Models differ ($987,900 to $1,168,000).",
-          "Models $987,900 to $1,168,000 (best $1,139,156)."
-        ],
-        "checked_on": "2026-12-02",
-        "city": "Forest",
-        "coordinate_source": "https://homefinder.com/realestateandhomes-detail/1214-Deer-Hollow-Rd_Forest_VA_24551_M65821-13548",
-        "county": "Bedford",
-        "detached_adu": 0,
-        "detached_garage": 0,
-        "discrepancies": [],
-        "eligibility_status": "confirmed_physical_match",
-        "eligible_for_map": true,
-        "features": [
-          "Custom brick home (2009) in Brookstone Estates (Forest 24551, Bedford County) on 2.3 acres per record (narrative says 3.39 acres), about 5,107 sf",
-          "6 bd (5 en-suite) / 5 full + 1 half; main-level primary; in-ground pool; backs up to woods/creek",
-          "Terrace level with second kitchen, theatre/family room, office and exercise room",
-          "6 bd / 5 full + 1 half, about 5,107 sf; built 2009; 2.3 acres per record"
-        ],
-        "fenced": 0,
-        "first_seen_at": null,
-        "historical_sale_amount": 700000,
-        "historical_sale_date": "2019-03-12",
-        "id": "offmarket-1214-deer-24551",
-        "in_default": 0,
-        "latitude": 37.354018,
-        "longitude": -79.316411,
-        "map_url": null,
-        "meets_must_haves": 1,
-        "multigenerational": 1,
-        "owner_interest": "Unknown; no outreach",
-        "photo_url": null,
-        "pier_or_dock": 0,
-        "price": null,
-        "property_page_site": "realtor",
-        "property_page_url": "https://www.realtor.com/realestateandhomes-detail/1214-Deer-Hollow-Rd_Forest_VA_24551_M65821-13548",
-        "property_pages": [
-          {
-            "label": "Realtor.com",
-            "site": "realtor",
-            "url": "https://www.realtor.com/realestateandhomes-detail/1214-Deer-Hollow-Rd_Forest_VA_24551_M65821-13548"
-          },
-          {
-            "label": "Homefinder",
-            "site": "homefinder",
-            "url": "https://homefinder.com/realestateandhomes-detail/1214-Deer-Hollow-Rd_Forest_VA_24551_M65821-13548"
-          }
-        ],
-        "property_type": "Off-market pilot",
-        "publish_on_map": true,
-        "sources": [
-          {
-            "checked_on": "2026-11-24",
-            "notes": "Saved __NEXT_DATA__ as /workspace/offmarket-daily-20261124/hf_next/6582113548.json. beds=6;full=5;half=1;lot_sqft=100000;best estimate=1139156;models=[1139156, 987900, 1168000];coords=(37.354018,-79.316411);last sale 2019-03-12 $700000",
-            "purpose": "PRIMARY exact property: current status, beds, full/half baths, lot, past MLS narrative/details, automated estimates, source coordinates",
-            "url": "https://homefinder.com/realestateandhomes-detail/1214-Deer-Hollow-Rd_Forest_VA_24551_M65821-13548"
-          },
-          {
-            "checked_on": "2026-11-24",
-            "notes": "Discovery list; physical facts taken from exact property page.",
-            "purpose": "Discovery only (Realtor.com sold-archive filter 5+bd/4+ba/2+ac, Bedford-County, discovered 20261115)",
-            "url": "https://www.realtor.com/realestateandhomes-detail/1214-Deer-Hollow-Rd_Forest_VA_24551_M65821-13548"
-          }
-        ],
-        "sqft": 5107,
-        "state": "VA",
-        "status": "offmarket_pilot",
-        "status_evidence": "Exact Homefinder (Realtor.com-powered) property page fetched 2026-11-24 shows status 'sold' with no active offering; Realtor.com address suggest returns ['recently_sold', 'off_market'] (no for_sale/pending/coming_soon). Not present in the 2026-11-24 Realtor.com/Redfin/Zillow listed scan or listings DB (normalized address+ZIP). Owner interest unknown.",
-        "status_label": "Off-market pilot—not listed / owner interest unknown",
-        "status_recheck_history": [
-          {
-            "date": "2026-12-02",
-            "hf_status": "sold",
-            "models_observed": [
-              1138445,
-              987900,
-              1168000
-            ],
-            "suggest_status": [
-              "recently_sold",
-              "off_market"
-            ]
-          }
-        ],
-        "url": "https://www.realtor.com/realestateandhomes-detail/1214-Deer-Hollow-Rd_Forest_VA_24551_M65821-13548",
-        "value_amount": 1139156,
-        "value_effective_date": null,
-        "value_kind": "Automated Real Estimate reference—not an asking price",
-        "value_models_observed": [
-          1139156,
-          987900,
-          1168000
-        ],
-        "value_observed_on": "2026-11-24",
-        "walkout_basement": 0,
-        "water_access_type": "None documented",
-        "waterfront": 0,
-        "year_built": 2009,
         "zip": "24551"
       },
       "type": "Feature"
@@ -144954,7 +145814,7 @@
           "Models $869,000 to $1,092,339 (best $1,069,300).",
           "Page shows a list date of 2025-03-13T19:14:00Z ($648,000); that same timestamp recurs on many unrelated records, so it is treated as a data artifact, not a documented current listing."
         ],
-        "checked_on": "2026-12-02",
+        "checked_on": "2026-12-14",
         "city": "Manakin Sabot",
         "coordinate_source": "https://homefinder.com/realestateandhomes-detail/437-Shadow-Creek-Ln_Manakin-Sabot_VA_23103_M63483-55664",
         "county": "Goochland",
@@ -145031,6 +145891,19 @@
               "recently_sold",
               "off_market"
             ]
+          },
+          {
+            "date": "2026-12-14",
+            "hf_status": "sold",
+            "models_observed": [
+              1041885,
+              868000,
+              1069300
+            ],
+            "suggest_status": [
+              "recently_sold",
+              "off_market"
+            ]
           }
         ],
         "url": "https://www.realtor.com/realestateandhomes-detail/437-Shadow-Creek-Ln_Manakin-Sabot_VA_23103_M63483-55664",
@@ -145077,7 +145950,7 @@
           "Models $788,000 to $861,800 (best $794,682).",
           "Page shows a list date of 2025-03-13T19:14:00Z ($519,900); that same timestamp recurs on many unrelated records, so it is treated as a data artifact, not a documented current listing."
         ],
-        "checked_on": "2026-12-02",
+        "checked_on": "2026-12-14",
         "city": "Goochland",
         "coordinate_source": "https://homefinder.com/realestateandhomes-detail/2151-Thoroughbred-Pkwy_Goochland_VA_23063_M60987-48381",
         "county": "Goochland",
@@ -145154,6 +146027,19 @@
               "recently_sold",
               "off_market"
             ]
+          },
+          {
+            "date": "2026-12-14",
+            "hf_status": "sold",
+            "models_observed": [
+              829000,
+              861800,
+              806640
+            ],
+            "suggest_status": [
+              "recently_sold",
+              "off_market"
+            ]
           }
         ],
         "url": "https://www.realtor.com/realestateandhomes-detail/2151-Thoroughbred-Pkwy_Goochland_VA_23063_M60987-48381",
@@ -145199,7 +146085,7 @@
           "Models $1,033,400 to $1,171,442 (best $1,068,000).",
           "Page shows a list date of 2025-03-13T18:21:02Z ($699,950); that same timestamp recurs on many unrelated records, so it is treated as a data artifact, not a documented current listing."
         ],
-        "checked_on": "2026-12-02",
+        "checked_on": "2026-12-14",
         "city": "Goochland",
         "coordinate_source": "https://homefinder.com/realestateandhomes-detail/2913-Fieldcourt-Ln_Goochland_VA_23063_M59780-81259",
         "county": "Goochland",
@@ -145276,6 +146162,19 @@
               "recently_sold",
               "off_market"
             ]
+          },
+          {
+            "date": "2026-12-14",
+            "hf_status": "sold",
+            "models_observed": [
+              1091000,
+              1119517,
+              1033400
+            ],
+            "suggest_status": [
+              "recently_sold",
+              "off_market"
+            ]
           }
         ],
         "url": "https://www.realtor.com/realestateandhomes-detail/2913-Fieldcourt-Ln_Goochland_VA_23063_M59780-81259",
@@ -145321,7 +146220,7 @@
           "Models $829,900 to $870,000 (best $854,411).",
           "Page shows a list date of 2024-03-18T21:56:14Z ($529,000); that same timestamp recurs on many unrelated records, so it is treated as a data artifact, not a documented current listing."
         ],
-        "checked_on": "2026-12-02",
+        "checked_on": "2026-12-14",
         "city": "Goochland",
         "coordinate_source": "https://homefinder.com/realestateandhomes-detail/2020-Steeplechase-Pkwy_Goochland_VA_23063_M59838-94746",
         "county": "Goochland",
@@ -145398,6 +146297,19 @@
               "recently_sold",
               "off_market"
             ]
+          },
+          {
+            "date": "2026-12-14",
+            "hf_status": "sold",
+            "models_observed": [
+              856309,
+              829900,
+              908000
+            ],
+            "suggest_status": [
+              "recently_sold",
+              "off_market"
+            ]
           }
         ],
         "url": "https://www.realtor.com/realestateandhomes-detail/2020-Steeplechase-Pkwy_Goochland_VA_23063_M59838-94746",
@@ -145443,7 +146355,7 @@
           "Models $672,300 to $748,000 (best $686,345).",
           "Page shows a list date of 2024-03-18T21:56:14Z ($449,950); that same timestamp recurs on many unrelated records, so it is treated as a data artifact, not a documented current listing."
         ],
-        "checked_on": "2026-12-02",
+        "checked_on": "2026-12-14",
         "city": "Goochland",
         "coordinate_source": "https://homefinder.com/realestateandhomes-detail/2035-Cartersville-Rd_Goochland_VA_23063_M59039-22033",
         "county": "Goochland",
@@ -145520,6 +146432,19 @@
               "recently_sold",
               "off_market"
             ]
+          },
+          {
+            "date": "2026-12-14",
+            "hf_status": "sold",
+            "models_observed": [
+              672300,
+              780000,
+              666760
+            ],
+            "suggest_status": [
+              "recently_sold",
+              "off_market"
+            ]
           }
         ],
         "url": "https://www.realtor.com/realestateandhomes-detail/2035-Cartersville-Rd_Goochland_VA_23063_M59039-22033",
@@ -145564,7 +146489,7 @@
           "Narrative is from a 2018 listing.",
           "Models $957,000 to $1,021,000 (best $984,269)."
         ],
-        "checked_on": "2026-12-02",
+        "checked_on": "2026-12-14",
         "city": "Manakin Sabot",
         "coordinate_source": "https://homefinder.com/realestateandhomes-detail/425-Shadow-Creek-Ln_Manakin-Sabot_VA_23103_M66209-37415",
         "county": "Goochland",
@@ -145635,6 +146560,19 @@
             "models_observed": [
               977305,
               1021000,
+              957000
+            ],
+            "suggest_status": [
+              "recently_sold",
+              "off_market"
+            ]
+          },
+          {
+            "date": "2026-12-14",
+            "hf_status": "sold",
+            "models_observed": [
+              961729,
+              1002000,
               957000
             ],
             "suggest_status": [
@@ -145807,7 +146745,7 @@
           "Models $805,000 to $916,053 (best $880,300).",
           "Page shows a list date of 2025-03-13T20:05:42Z ($599,950); that same timestamp recurs on many unrelated records, so it is treated as a data artifact, not a documented current listing."
         ],
-        "checked_on": "2026-12-02",
+        "checked_on": "2026-12-14",
         "city": "Montpelier",
         "coordinate_source": "https://homefinder.com/realestateandhomes-detail/15475-Pine-Green-Ln_Montpelier_VA_23192_M59671-01747",
         "county": "Hanover",
@@ -145879,6 +146817,19 @@
               915006,
               880300,
               805000
+            ],
+            "suggest_status": [
+              "recently_sold",
+              "off_market"
+            ]
+          },
+          {
+            "date": "2026-12-14",
+            "hf_status": "sold",
+            "models_observed": [
+              880300,
+              923697,
+              855000
             ],
             "suggest_status": [
               "recently_sold",
@@ -173799,10 +174750,133 @@
         "zip": "22551"
       },
       "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -82.18283,
+          36.621722
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "acres": 6.69,
+        "added_to_pilot_on": "2026-12-14",
+        "address": "420 N Pinecrest Ln",
+        "basement": 0,
+        "baths": 4.5,
+        "baths_full": 4,
+        "baths_half": 1,
+        "beds": 6,
+        "caveats": [
+          "Reference estimate observed 2026-12-14: single model $337,000 (provider/date not displayed). Not an appraisal, current asking price, or evidence of willingness to sell. The estimate is well below the 2019-09-27 sale price of $475,000 - treat with caution.",
+          "Physical facts come from a record without listing narrative or MLS source (no listing id/agent on page; cooling \"Unknown\"); likely public-record data. Not independently corroborated by assessor GIS, inspection or survey. No owner contacted.",
+          "Historical sale 2019-09-27 for $475,000 shown separately, not a current value.",
+          "No photos/description; interior layout, condition and septic/well not verified."
+        ],
+        "checked_on": "2026-12-14",
+        "city": "Bristol",
+        "coordinate_source": "Homefinder/Realtor.com exact property page M6653687636 location.address.coordinate (36.621722,-82.18283)",
+        "county": "Bristol (independent city)",
+        "detached_adu": 0,
+        "detached_garage": 0,
+        "discrepancies": [
+          "Homefinder page status \"sold\" vs Realtor.com page \"off_market\"; both indicate not currently listed."
+        ],
+        "eligibility_status": "confirmed_physical_match",
+        "eligible_for_map": true,
+        "features": [
+          "Two-story brick single-family, built 1984, 4,407 sf, 10 rooms; 6.69 ac (291,416 sf); City of Bristol, VA; west of I-95",
+          "6 bd / 4 full + 1 half (Total baths 5) per record on exact page",
+          "Garage recorded (type not specified); fireplace; forced-air heat",
+          "No waterfront/dock, basement, ADU or multigenerational features recorded"
+        ],
+        "fenced": 0,
+        "first_seen_at": null,
+        "historical_sale_amount": 475000,
+        "historical_sale_date": "2019-09-27",
+        "id": "offmarket-420-n-pinecrest-24201",
+        "in_default": 0,
+        "latitude": 36.621722,
+        "longitude": -82.18283,
+        "map_url": null,
+        "meets_must_haves": 1,
+        "multigenerational": 0,
+        "owner_interest": "Unknown; no outreach",
+        "photo_url": null,
+        "pier_or_dock": 0,
+        "price": null,
+        "property_page_site": "realtor",
+        "property_page_url": "https://www.realtor.com/realestateandhomes-detail/420-N-Pinecrest-Ln_Bristol_VA_24201_M66536-87636",
+        "property_pages": [
+          {
+            "label": "Realtor.com",
+            "site": "realtor",
+            "url": "https://www.realtor.com/realestateandhomes-detail/420-N-Pinecrest-Ln_Bristol_VA_24201_M66536-87636"
+          },
+          {
+            "label": "Homefinder",
+            "site": "homefinder",
+            "url": "https://homefinder.com/realestateandhomes-detail/420-N-Pinecrest-Ln_Bristol_VA_24201_M66536-87636"
+          }
+        ],
+        "property_type": "Off-market pilot",
+        "publish_on_map": true,
+        "sources": [
+          {
+            "checked_on": "2026-12-14",
+            "notes": "Saved /workspace/offmarket-daily-20261214/hf_next/6653687636.json",
+            "purpose": "PRIMARY exact property: status, beds, full/half baths, lot, automated estimate, coordinates",
+            "url": "https://homefinder.com/realestateandhomes-detail/420-N-Pinecrest-Ln_Bristol_VA_24201_M66536-87636"
+          },
+          {
+            "checked_on": "2026-12-14",
+            "notes": "Saved realtor_6653687636.html",
+            "purpose": "Realtor.com exact property page: status off_market, same facts",
+            "url": "https://www.realtor.com/realestateandhomes-detail/420-N-Pinecrest-Ln_Bristol_VA_24201_M66536-87636"
+          },
+          {
+            "checked_on": "2026-12-14",
+            "notes": "mpr_id 6653687636; prop_status [recently_sold, off_market]",
+            "purpose": "Realtor.com address suggest status",
+            "url": "https://www.realtor.com/frontdoor/parser/suggest"
+          }
+        ],
+        "sqft": 4407,
+        "state": "VA",
+        "status": "offmarket_pilot",
+        "status_evidence": "Realtor.com exact page fetched 2026-12-14: status off_market (sold 2019-09-27); Homefinder exact page: status sold; Realtor.com address suggest prop_status [recently_sold, off_market]. Not present in the 2026-12-14 Realtor/Redfin/Zillow listed scans or listings DB (Movoto listed HTTP 403 - not cross-checked). Historical sold status alone is not proof; current off-market status rests on the 2026-12-14 page/suggest status. Owner interest unknown.",
+        "status_label": "Off-market pilot—not listed / owner interest unknown",
+        "status_recheck_history": [
+          {
+            "date": "2026-12-14",
+            "hf_status": "sold",
+            "note": "Discovered and published 2026-12-14",
+            "suggest_status": [
+              "recently_sold",
+              "off_market"
+            ]
+          }
+        ],
+        "url": "https://www.realtor.com/realestateandhomes-detail/420-N-Pinecrest-Ln_Bristol_VA_24201_M66536-87636",
+        "value_amount": 337000,
+        "value_effective_date": null,
+        "value_kind": "Automated Real Estimate reference—not an asking price",
+        "value_models_observed": [
+          337000
+        ],
+        "value_observed_on": "2026-12-14",
+        "walkout_basement": 0,
+        "water_access_type": "None documented",
+        "waterfront": 0,
+        "year_built": 1984,
+        "zip": "24201"
+      },
+      "type": "Feature"
     }
   ],
-  "generated_at": "2026-12-13T05:03:01-05:00",
-  "generated_label": "Dec 13, 2026, 5:03 AM ET",
+  "generated_at": "2026-12-14T05:08:57-05:00",
+  "generated_label": "Dec 14, 2026, 5:08 AM ET",
   "name": "InnovoGeo home search — VA",
   "type": "FeatureCollection"
 }
